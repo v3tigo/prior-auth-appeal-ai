@@ -1,0 +1,12 @@
+{
+  "case_id": "PA-2026-441",
+  "payer_name": "BlueCross Health",
+  "procedure_or_med": "Lumbar Spine MRI without contrast",
+  "diagnosis_summary": "Persistent L5 radiculopathy with 8 weeks of lower back pain",
+  "prior_treatments_tried": [
+    "6 weeks physical therapy",
+    "Oral NSAIDs"
+  ],
+  "denial_reason": "Insufficient documentation of conservative therapy",
+  "clinical_notes": "Patient completed 12 PT sessions with persistent paresthesia and positive straight-leg raise."
+}
